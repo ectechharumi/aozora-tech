@@ -268,6 +268,33 @@ button:focus-visible {
   background: var(--gold-line);
 }
 
+.hero-slogan-brand {
+  margin: 0 0 0.65rem;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.42em;
+  color: var(--gold);
+}
+
+.hero-slogan-jp {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 1.05rem;
+  letter-spacing: 0.16em;
+  color: var(--navy);
+  line-height: 1.8;
+}
+
+.hero-slogan-en {
+  margin: 0.35rem 0 2.25rem;
+  font-family: var(--serif);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+}
+
 .hero-motto {
   margin: 0;
   font-family: var(--serif);
@@ -276,6 +303,17 @@ button:focus-visible {
   line-height: 1.85;
   letter-spacing: 0.14em;
   color: var(--navy);
+}
+
+.hero-motto-en {
+  margin: 1rem auto 0;
+  max-width: 36rem;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(0.8rem, 1.7vw, 0.95rem);
+  line-height: 1.7;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
 }
 
 .hero-lead {
@@ -332,6 +370,26 @@ button:focus-visible {
   height: 1px;
   margin-top: 1rem;
   background: var(--gold);
+}
+
+.section-title-center {
+  text-align: center;
+}
+
+.section-title-center::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.measure-center {
+  max-width: var(--measure);
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.measure-center .section-kicker {
+  text-align: center;
 }
 
 .prose p {
@@ -534,14 +592,13 @@ button:focus-visible {
 
 /* ----- Philosophy ----- */
 
-.philosophy {
-  text-align: center;
-  padding: 4.5rem 1.5rem 5.5rem;
+.philosophy-motto-block {
+  margin: 0 auto;
+  max-width: 36rem;
 }
 
 .philosophy-motto {
-  margin: 0 auto 2.5rem;
-  max-width: 28rem;
+  margin: 0 auto;
   font-family: var(--serif);
   font-weight: 500;
   font-size: clamp(1.35rem, 3.2vw, 1.9rem);
@@ -550,23 +607,153 @@ button:focus-visible {
   color: var(--navy);
 }
 
-.philosophy-motto::before,
-.philosophy-motto::after {
-  content: "";
-  display: block;
-  width: 2.5rem;
-  height: 1px;
-  margin: 0 auto;
-  background: var(--gold-line);
+.philosophy-motto-en {
+  margin: 1rem auto 0;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(0.8rem, 1.7vw, 0.95rem);
+  line-height: 1.7;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
 }
 
-.philosophy-motto::before { margin-bottom: 2rem; }
-.philosophy-motto::after { margin-top: 2rem; }
-
-.philosophy .prose {
+.vision-jp {
   margin: 0 auto;
-  max-width: 36rem;
+  max-width: 32rem;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(1.15rem, 2.6vw, 1.45rem);
+  line-height: 1.95;
+  letter-spacing: 0.1em;
+  color: var(--navy);
+}
+
+.vision-en {
+  margin: 0.9rem auto 0;
+  max-width: 32rem;
+  font-family: var(--serif);
+  font-size: 0.875rem;
+  line-height: 1.75;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+
+.value-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.value-grid li {
+  padding: 1.5rem 1.15rem 1.6rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.value-en {
+  margin: 0 0 0.55rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.value-grid h3 {
+  margin: 0 0 0.7rem;
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--navy);
+}
+
+.value-grid li > p:last-child {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.85;
+  color: var(--ink);
+}
+
+.slogan-brand {
+  margin: 0 0 0.85rem;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+  letter-spacing: 0.42em;
+  color: var(--navy);
+}
+
+.slogan-jp {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(1.2rem, 2.6vw, 1.5rem);
+  letter-spacing: 0.16em;
+  color: var(--navy);
+  line-height: 1.85;
+}
+
+.slogan-en {
+  margin: 0.7rem 0 0;
+  font-family: var(--serif);
+  font-size: 0.9rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+}
+
+.slogan-note {
+  margin: 1.75rem auto 0;
+  max-width: 32rem;
   text-align: left;
+  font-size: 0.9375rem;
+  line-height: 2;
+  color: var(--ink);
+}
+
+.japan-value-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: japan-value;
+}
+
+.japan-value-list li {
+  position: relative;
+  padding: 1.35rem 0 1.35rem 4.25rem;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.95;
+  color: var(--ink);
+  counter-increment: japan-value;
+}
+
+.japan-value-list li:first-child {
+  border-top: 1px solid var(--line);
+}
+
+.japan-value-list li::before {
+  content: counter(japan-value, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 1.45rem;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  letter-spacing: 0.12em;
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.positioning-text {
+  margin: 0 auto;
+  max-width: 32rem;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 1.05rem;
+  line-height: 2.05;
+  letter-spacing: 0.06em;
+  color: var(--navy);
 }
 
 /* ----- Contact ----- */
@@ -667,6 +854,10 @@ button:focus-visible {
     grid-template-columns: 1fr;
     gap: 0.35rem;
   }
+
+  .value-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 720px) {
@@ -710,6 +901,14 @@ button:focus-visible {
 
   .hero-motto {
     letter-spacing: 0.1em;
+  }
+
+  .value-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .japan-value-list li {
+    padding-left: 3.5rem;
   }
 
   .section {
